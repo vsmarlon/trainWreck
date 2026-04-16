@@ -1,0 +1,44 @@
+RELATORIO FINAL DA SIMULACAO DE TREM
+Periodo de partidas: 08:00 ate 17:30
+Total de trens concluidos: 40
+
+Estacao 1
+  Total que subiu: 178
+  Total que desceu: 234
+
+Estacao 2
+  Total que subiu: 194
+  Total que desceu: 158
+
+Estacao 3
+  Total que subiu: 254
+  Total que desceu: 174
+
+Estacao 4
+  Total que subiu: 171
+  Total que desceu: 205
+
+Estacao 5
+  Total que subiu: 165
+  Total que desceu: 217
+
+Estacao 6
+  Total que subiu: 146
+  Total que desceu: 206
+
+Estacao 7
+  Total que subiu: 182
+  Total que desceu: 222
+
+Estacao 8
+  Total que subiu: 216
+  Total que desceu: 208
+
+Estacao 9
+  Total que subiu: 186
+  Total que desceu: 198
+
+Estacao 10
+  Total que subiu: 179
+  Total que desceu: 155
+
